@@ -1,0 +1,36 @@
+# Git & Local Environments
+.git/
+.gitignore
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+
+# Secrets & Credentials
+*.pem
+*.key
+*secret*.json
+*credentials*.json
+*service_account*.json
+jwt_secret.txt
+mcp_token.txt
+
+# Python Cache & Test Artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+tests/
+*.db
+*.sqlite*
+
+# Demo Presenter & Seeding Assets (not needed inside Cloud Run container)
+demo_emails/
+gemini_enterprise/
+walmart_demo_run_of_show.html
+start_demo.sh
+deploy.sh
+.DS_Store

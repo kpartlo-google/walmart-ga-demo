@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-7Q5yS/ZzOFSVZI5aLpI6k11Hat8dGDZAKuspDQ6LyVQ='; script-src 'sha256-EGhFXHKbB28UjGDYYjlLrbyOhAsvWzgR0pqQOCvRMyg='; img-src 'self' data:; base-uri 'none'; form-action 'none';">
+  <title>WALMART STORE #2154 • GEMINI ENTERPRISE EBC RUN OF SHOW</title>
+  <style>
+    :root {
+      --wmt-blue: #0071CE; --wmt-blue-deep: #004F9A; --wmt-navy: #041E42; --wmt-spark: #FFC220;
+      --wmt-tint: #E6F1FC; --canvas: #F4F6F9; --surface: #FFFFFF; --surface-subtle: #F8FAFC;
+      --border: #D9E2EC; --ink-primary: #0F172A; --ink-secondary: #334155; --ink-muted: #64748B;
+      --healthy-bg: #ECFDF5; --healthy-fg: #065F46; --healthy-border: #A7F3D0;
+      --watch-bg: #FFFBEB; --watch-fg: #92400E; --radius: 12px;
+      --shadow: 0 1px 3px rgba(4, 30, 66, 0.07), 0 1px 2px rgba(4, 30, 66, 0.04);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink-primary); font-family: var(--font-sans); font-size: 14px; line-height: 1.55; }
+    .wmt-header { background: var(--wmt-navy); color: #FFFFFF; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-bottom: 3px solid var(--wmt-spark); }
+    .wmt-brand { display: flex; align-items: center; gap: 12px; }
+    .wmt-lockup { font-size: 15px; font-weight: 700; letter-spacing: 0.03em; margin: 0; }
+    .wmt-badge { background: rgba(255, 194, 32, 0.16); color: var(--wmt-spark); border: 1px solid rgba(255, 194, 32, 0.45); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 24px; display: grid; gap: 20px; }
+    .top-grid { display: grid; grid-template-columns: 1fr 1.35fr; gap: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; box-shadow: var(--shadow); }
+    .section-kicker { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--wmt-blue-deep); margin: 0 0 6px; }
+    .timer-display { font-size: 42px; font-weight: 800; color: var(--wmt-navy); font-variant-numeric: tabular-nums; line-height: 1.1; margin: 4px 0 8px; }
+    .timer-stage { font-size: 13px; font-weight: 600; color: var(--ink-secondary); margin-bottom: 10px; }
+    progress { width: 100%; height: 8px; border-radius: 999px; overflow: hidden; appearance: none; margin-bottom: 14px; }
+    progress::-webkit-progress-bar { background: #E2E8F0; border-radius: 999px; }
+    progress::-webkit-progress-value { background: var(--wmt-blue); border-radius: 999px; }
+    .btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    button { font-family: inherit; font-size: 13px; font-weight: 600; border-radius: 8px; padding: 7px 14px; cursor: pointer; border: 1px solid var(--border); background: var(--surface-subtle); color: var(--ink-primary); transition: background 0.15s ease, border-color 0.15s ease; }
+    button:hover { background: var(--wmt-tint); border-color: var(--wmt-blue); }
+    .btn-primary { background: var(--wmt-blue); color: #FFFFFF; border-color: var(--wmt-blue); }
+    .btn-primary:hover { background: var(--wmt-blue-deep); border-color: var(--wmt-blue-deep); color: #FFFFFF; }
+    .preflight-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .ready-pill { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--watch-bg); color: var(--watch-fg); font-variant-numeric: tabular-nums; }
+    .ready-pill.is-ready { background: var(--healthy-bg); color: var(--healthy-fg); border: 1px solid var(--healthy-border); }
+    .check-list { display: grid; gap: 10px; }
+    .check-item { display: flex; align-items: flex-start; gap: 10px; padding: 9px 12px; border-radius: 8px; background: var(--surface-subtle); border: 1px solid var(--border); cursor: pointer; font-size: 13px; }
+    .check-item.checked { background: var(--healthy-bg); border-color: var(--healthy-border); }
+    .check-item input { margin-top: 3px; accent-color: var(--wmt-blue); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; background: #EEF2F6; padding: 1px 5px; border-radius: 4px; color: var(--wmt-navy); }
+    .acts-stack { display: grid; gap: 16px; }
+    .act-card { background: var(--surface); border: 1px solid var(--border); border-left: 5px solid #CBD5E1; border-radius: var(--radius); padding: 18px 22px; box-shadow: var(--shadow); transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+    .act-card.active-act { border-color: var(--wmt-blue); border-left: 5px solid var(--wmt-spark); box-shadow: 0 0 0 2px rgba(0, 113, 206, 0.16), var(--shadow); }
+    .act-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+    .act-title { font-size: 16px; font-weight: 700; color: var(--wmt-navy); margin: 0; }
+    .time-pill { font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; background: var(--wmt-tint); color: var(--wmt-blue-deep); padding: 3px 10px; border-radius: 999px; }
+    .talk-track { margin: 0 0 12px; color: var(--ink-secondary); }
+    .prompt-box { background: var(--surface-subtle); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-top: 10px; display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; }
+    .prompt-meta { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 4px; }
+    .prompt-text { margin: 0; font-size: 13.5px; font-weight: 500; color: var(--ink-primary); }
+    .copy-btn { white-space: nowrap; flex-shrink: 0; }
+    .takeaways-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .takeaway-card { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--wmt-blue); border-radius: 10px; padding: 14px 16px; }
+    .takeaway-card h3 { font-size: 13px; font-weight: 700; color: var(--wmt-navy); margin: 0 0 6px; }
+    .takeaway-card p { font-size: 12.5px; color: var(--ink-secondary); margin: 0; }
+    .toast { position: fixed; right: 24px; bottom: 24px; background: var(--wmt-navy); color: #FFFFFF; border-left: 4px solid var(--wmt-spark); padding: 10px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; box-shadow: 0 6px 18px rgba(4, 30, 66, 0.24); opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity 0.18s ease, transform 0.18s ease; }
+    .toast.visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 900px) { .top-grid { grid-template-columns: 1fr; } .takeaways-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .takeaways-grid { grid-template-columns: 1fr; } .prompt-box { flex-direction: column; } }
+  </style>
+</head>
+<body>
+  <header class="wmt-header">
+    <div class="wmt-brand">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <g fill="#FFC220">
+          <rect x="14.2" y="1.5" width="3.6" height="8.5" rx="1.8" />
+          <rect x="14.2" y="22.0" width="3.6" height="8.5" rx="1.8" />
+          <rect x="14.2" y="1.5" width="3.6" height="8.5" rx="1.8" transform="rotate(60 16 16)" />
+          <rect x="14.2" y="22.0" width="3.6" height="8.5" rx="1.8" transform="rotate(60 16 16)" />
+          <rect x="14.2" y="1.5" width="3.6" height="8.5" rx="1.8" transform="rotate(120 16 16)" />
+          <rect x="14.2" y="22.0" width="3.6" height="8.5" rx="1.8" transform="rotate(120 16 16)" />
+        </g>
+      </svg>
+      <h1 class="wmt-lockup">WALMART STORE #2154 • GEMINI ENTERPRISE EBC RUN OF SHOW</h1>
+    </div>
+    <span class="wmt-badge">Persona: Rachel Lin, Store Manager • Rogers Supercenter #2154</span>
+  </header>
+
+  <main class="container">
+    <section class="top-grid">
+      <div class="card">
+        <p class="section-kicker">5-Minute Live Pacing Clock</p>
+        <div id="timer-readout" class="timer-display">05:00</div>
+        <div id="timer-stage" class="timer-stage">Active Segment: Hook (0:00–0:45)</div>
+        <progress id="timer-progress" max="300" value="0"></progress>
+        <div class="btn-row">
+          <button id="btn-start" type="button" class="btn-primary">Start</button>
+          <button id="btn-pause" type="button">Pause</button>
+          <button id="btn-reset" type="button">Reset</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="preflight-head">
+          <p class="section-kicker">3-Step Pre-Flight Checklist</p>
+          <span id="preflight-status" class="ready-pill">0 / 3 Verified</span>
+        </div>
+        <div class="check-list">
+          <label class="check-item">
+            <input type="checkbox" class="preflight-cb">
+            <span><strong>1. Connectors &amp; Memories:</strong> <code>walmart-store-ops-mcp</code> (15 tools / 16 tables) + Gmail/Outlook inbox (<code>demo_emails/</code>) + <code>walmart_store_manager_memories.md</code> active.</span>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" class="preflight-cb">
+            <span><strong>2. Gemini Enterprise Skills:</strong> Both Skills uploaded (<code>walmart-store-manager-brief</code> &amp; <code>walmart-brand-design</code>).</span>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" class="preflight-cb">
+            <span><strong>3. Overnight Schedule Run:</strong> <code>5:00 AM Overnight Daily Brief</code> (<code>daily_store_opening_schedule.md</code>) executed ahead of shift start.</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="acts-stack" aria-label="Run of Show Acts">
+      <article class="act-card active-act" data-start="0" data-end="45" data-label="Hook (0:00–0:45)">
+        <div class="act-header">
+          <h2 class="act-title">Hook — From 13-Page Reports to an Executive Assistant (PRD 2001)</h2>
+          <span class="time-pill">0:00–0:45</span>
+        </div>
+        <p class="talk-track">Frame Store Manager Rachel Lin's morning at Rogers Supercenter #2154 ahead of a 2:00 PM Market 12 Walk. Instead of stitching together BigQuery reports, AMP bulletins, calendars, weather, customer surveys, MyWalmart tasks, Teams, and Email—Gemini acts as Rachel's executive assistant (not another rigid dashboard), delivering a prioritized overnight brief, explaining why each issue matters, and launching straight into action.</p>
+      </article>
+
+      <article class="act-card" data-start="45" data-end="135" data-label="Act 1 — Overnight Daily Brief &amp; DoD Synthesis (0:45–2:15)">
+        <div class="act-header">
+          <h2 class="act-title">Act 1 — Start Your Day: Overnight Daily Brief, Cross-Source Signals &amp; What Changed</h2>
+          <span class="time-pill">0:45–2:15</span>
+        </div>
+        <p class="talk-track">Open Rachel's morning Daily Brief. Watch Gemini anchor to her overnight snapshot and learned preferences while keeping mandatory corporate AMP directives visible—correlating Overnight Coach handoffs, inbox memos, 21°F freeze &amp; competitor tire signals, calendar checkpoints, customer feedback, and day-over-day department shifts into an answer-first Walmart-branded brief.</p>
+        <div class="prompt-box">
+          <div>
+            <div class="prompt-meta">Copyable Prompt 1 — Overnight Daily Brief &amp; Day-over-Day Priorities</div>
+            <p id="prompt-1" class="prompt-text">Walk me through my Store #2154 Daily Brief before our 6:00 AM Coach huddle—what are the top three priorities, what changed since yesterday, what mandatory AMP notices, calendar events, weather/local signals, customer feedback, handoffs, or overnight emails matter today, and what should I do first?</p>
+          </div>
+          <button type="button" class="copy-btn btn-primary" data-copy-target="prompt-1">Copy Prompt</button>
+        </div>
+      </article>
+
+      <article class="act-card" data-start="135" data-end="225" data-label="Act 2 — Explore Reasoning, Dept 10 Deep Dive &amp; Action (2:15–3:45)">
+        <div class="act-header">
+          <h2 class="act-title">Act 2 — Conversational Exploration, Dept 10 Deep Dive, Task Delegation &amp; Escalation</h2>
+          <span class="time-pill">2:15–3:45</span>
+        </div>
+        <p class="talk-track">Ask Gemini to explain its reasoning and drill into the Auto Care Center (Dept 10) spike. Gemini ties customer survey complaints and the 265/70R17 shortfall to Trailer TRK-TDC-8841 at Door 6, identifies TIA-certified tech coverage (Derek Holloway in Dept 09), verifies One Walmart SOPs, delegates a MyWalmart task, messages ACC &amp; Receiving on Teams, and drafts a plain-text vendor escalation email for Bay 4.</p>
+        <div class="prompt-box">
+          <div>
+            <div class="prompt-meta">Copyable Prompt 2A — AI Reasoning, Dept 10 Deep Dive, MyWalmart Delegation &amp; Teams</div>
+            <p id="prompt-2a" class="prompt-text">Explain why you ranked Automotive #1—show the day-over-day jump, customer feedback, tire stock vs. TRK-TDC-8841, and TIA tech coverage. Verify One Walmart policy, update or assign the MyWalmart task for Derek Holloway's flex, and message Marcus Vance and Receiving on Teams.</p>
+          </div>
+          <button type="button" class="copy-btn btn-primary" data-copy-target="prompt-2a">Copy Prompt 2A</button>
+        </div>
+        <div class="prompt-box">
+          <div>
+            <div class="prompt-meta">Copyable Prompt 2B — Follow-Up Vendor &amp; Facilities Escalation Email</div>
+            <p id="prompt-2b" class="prompt-text">Draft an urgent escalation email to Ozark Lift dispatch and Market 12 Facilities, copying Marcus Vance, to get Bay 4's hydraulic lift repaired this morning ahead of our 2 PM Market Walk.</p>
+          </div>
+          <button type="button" class="copy-btn" data-copy-target="prompt-2b">Copy Prompt 2B</button>
+        </div>
+      </article>
+
+      <article class="act-card" data-start="225" data-end="301" data-label="Act 3 — Personalization, End Your Day &amp; Schedule (3:45–5:00)">
+        <div class="act-header">
+          <h2 class="act-title">Act 3 — Progressive Personalization, End-of-Day Handoff &amp; Overnight Schedule</h2>
+          <span class="time-pill">3:45–5:00</span>
+        </div>
+        <p class="talk-track">Teach Gemini how Rachel prefers tomorrow's brief through natural conversation (saving her preference without manual configuration), reconcile completed vs. remaining MyWalmart tasks, persist a Closing-to-Overnight Shift Handoff note for Coach Logan Pierce, and reveal the proactive 5:00 AM Overnight Schedule.</p>
+        <div class="prompt-box">
+          <div>
+            <div class="prompt-meta">Copyable Prompt 3 — Save Brief Preference, Reconcile Tasks &amp; Log Overnight Handoff</div>
+            <p id="prompt-3" class="prompt-text">For tomorrow's Daily Brief, keep leading with my top 3 exceptions plus weather/competitor impacts before the 6 AM huddle and save that preference. Also reconcile today's completed versus open MyWalmart tasks and log a high-priority closing shift handoff note for Overnight Coach Logan Pierce.</p>
+          </div>
+          <button type="button" class="copy-btn btn-primary" data-copy-target="prompt-3">Copy Prompt 3</button>
+        </div>
+      </article>
+    </section>
+
+    <footer class="takeaways-grid" aria-label="Executive Takeaways">
+      <div class="takeaway-card">
+        <h3>1. Multi-Source Executive Assistant Synthesis</h3>
+        <p>Unifies BigQuery store metrics &amp; yesterday deltas, AMP notices, calendar events, weather/local signals, customer feedback, MyWalmart tasks, and Gmail/Outlook memos in one place.</p>
+      </div>
+      <div class="takeaway-card">
+        <h3>2. Transparent Reasoning &amp; One Walmart SOPs</h3>
+        <p>Recommendations stay strictly advisory—grounded in live raw data, transparent prioritization rationale, and verified One Walmart safety &amp; operating policies.</p>
+      </div>
+      <div class="takeaway-card">
+        <h3>3. Direct Actioning &amp; Shift Continuity</h3>
+        <p>Moves effortlessly from insight to execution: MyWalmart task delegation, Microsoft Teams dispatches, structured shift handoff logs, and copy-ready escalation drafts.</p>
+      </div>
+      <div class="takeaway-card">
+        <h3>4. Progressive Personalization &amp; Overnight Readiness</h3>
+        <p>Learns manager preferences conversationally while preserving mandatory corporate notices—powered by Skills, Memories, and the 5:00 AM Overnight Schedule.</p>
+      </div>
+    </footer>
+  </main>
+
+  <div id="copy-toast" class="toast" role="status" aria-live="polite">Prompt copied to clipboard</div>
+
+  <script>
+    (function () {
+      const TOTAL_SECONDS = 300;
+      let remaining = TOTAL_SECONDS;
+      let intervalId = null;
+      let toastTimer = null;
+
+      const readoutEl = document.getElementById("timer-readout");
+      const stageEl = document.getElementById("timer-stage");
+      const progressEl = document.getElementById("timer-progress");
+      const actCards = Array.from(document.querySelectorAll(".act-card"));
+      const toastEl = document.getElementById("copy-toast");
+
+      function formatClock(sec) {
+        const mins = Math.floor(sec / 60);
+        const rem = sec % 60;
+        return String(mins).padStart(2, "0") + ":" + String(rem).padStart(2, "0");
+      }
+
+      function syncTimerUI() {
+        const elapsed = TOTAL_SECONDS - remaining;
+        readoutEl.textContent = formatClock(remaining);
+        progressEl.value = elapsed;
+        let activeLabel = "Demo Complete (05:00)";
+        for (const card of actCards) {
+          const start = Number(card.getAttribute("data-start"));
+          const end = Number(card.getAttribute("data-end"));
+          const isCurrent = elapsed >= start && elapsed < end;
+          card.classList.toggle("active-act", isCurrent);
+          if (isCurrent) activeLabel = card.getAttribute("data-label") || "";
+        }
+        stageEl.textContent = "Active Segment: " + activeLabel;
+      }
+
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add("visible");
+        if (toastTimer !== null) window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(function () { toastEl.classList.remove("visible"); }, 2200);
+      }
+
+      document.getElementById("btn-start").addEventListener("click", function () {
+        if (intervalId !== null) return;
+        if (remaining <= 0) remaining = TOTAL_SECONDS;
+        syncTimerUI();
+        intervalId = window.setInterval(function () {
+          if (remaining > 0) {
+            remaining -= 1;
+            syncTimerUI();
+          } else {
+            window.clearInterval(intervalId);
+            intervalId = null;
+            showToast("5:00 EBC Run of Show complete");
+          }
+        }, 1000);
+      });
+
+      document.getElementById("btn-pause").addEventListener("click", function () {
+        if (intervalId !== null) { window.clearInterval(intervalId); intervalId = null; }
+      });
+
+      document.getElementById("btn-reset").addEventListener("click", function () {
+        if (intervalId !== null) { window.clearInterval(intervalId); intervalId = null; }
+        remaining = TOTAL_SECONDS;
+        syncTimerUI();
+      });
+
+      const checkboxes = Array.from(document.querySelectorAll(".preflight-cb"));
+      const preflightStatus = document.getElementById("preflight-status");
+      function updatePreflight() {
+        let checkedCount = 0;
+        for (const cb of checkboxes) {
+          const parent = cb.closest(".check-item");
+          if (cb.checked) {
+            checkedCount += 1;
+            if (parent) parent.classList.add("checked");
+          } else if (parent) {
+            parent.classList.remove("checked");
+          }
+        }
+        preflightStatus.textContent = checkedCount === checkboxes.length
+          ? "Ready for Live EBC (3 / 3)"
+          : checkedCount + " / " + checkboxes.length + " Verified";
+        preflightStatus.classList.toggle("is-ready", checkedCount === checkboxes.length);
+      }
+      for (const cb of checkboxes) cb.addEventListener("change", updatePreflight);
+
+      for (const btn of document.querySelectorAll(".copy-btn")) {
+        btn.addEventListener("click", function () {
+          const targetId = btn.getAttribute("data-copy-target");
+          const targetEl = targetId ? document.getElementById(targetId) : null;
+          if (!targetEl) return;
+          const text = (targetEl.textContent || "").trim();
+          const originalLabel = btn.textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              btn.textContent = "Copied";
+              showToast("Store Manager prompt copied to clipboard");
+              window.setTimeout(function () { btn.textContent = originalLabel; }, 1600);
+            }).catch(function () { showToast("Select prompt text manually to copy"); });
+          } else {
+            showToast("Clipboard unavailable in this context");
+          }
+        });
+      }
+
+      syncTimerUI();
+    })();
+  </script>
+</body>
+</html>
